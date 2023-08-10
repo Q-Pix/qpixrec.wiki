@@ -1,1 +1,1 @@
-Welcome to the LightlessReconstruction wiki!
+Welcome to the qpixrec wiki!
